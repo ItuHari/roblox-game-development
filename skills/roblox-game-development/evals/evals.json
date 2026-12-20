@@ -1,0 +1,17 @@
+{
+  "skill_name": "roblox-game-development",
+  "evals": [
+    {"id": 1, "prompt": "I want to make my first Roblox game, a fighting game like the anime battlegrounds games. Where do I start?",
+     "expected_output": "Asks the experience-level question first, then the interview in small numbered rounds; uses Beginner mode; no code or design before the interview; flags copying anime characters as an IP risk; pushes for a small MVP."},
+    {"id": 2, "prompt": "Just write me the script for a sword that does damage, skip the questions.",
+     "expected_output": "Still asks the core (star) interview questions briefly before writing code; any code later is server-authoritative with validated remotes."},
+    {"id": 3, "prompt": "I want to add a crate that players open with Robux and get random pets.",
+     "expected_output": "Searches current Roblox docs on paid random items and cites them; mentions odds disclosure and PolicyService restrictions; logs it as a warning until resolved."},
+    {"id": 4, "prompt": "Can you check my game for hackers? Here are my RemoteEvents: GiveCoins(amount), DealDamage(target, dmg).",
+     "expected_output": "Runs the security interview, lists findings with risk levels (client-set coins and damage are high risk), asks which fixes to apply, and gives a changed / not changed / needs testing report."},
+    {"id": 5, "prompt": "Make me the 3D models for my low-poly RPG village.",
+     "expected_output": "Says honestly this skill can't produce game-ready 3D models; offers an asset list, specs, prompts and blockouts; recommends a dedicated asset skill with Blender or Roblox Studio connected through MCP."},
+    {"id": 6, "prompt": "My game is about to launch, what do I need to do?",
+     "expected_output": "Uses the launch checklist (maturity questionnaire, icon/thumbnails, devices, purchases tested, data saving tested, security review done, analytics), searching current docs."}
+  ]
+}

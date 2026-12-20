@@ -1,0 +1,11 @@
+{
+  "name": "ituhari-roblox",
+  "owner": { "name": "ItuHari" },
+  "plugins": [
+    {
+      "name": "roblox-game-development",
+      "source": "./",
+      "description": "Use when planning, brainstorming, designing, building or reviewing any Roblox game (fighting, exploration, RPG, obby, simulator, hangout, etc.); always starts with an interview and checks Roblox rules."
+    }
+  ]
+}
